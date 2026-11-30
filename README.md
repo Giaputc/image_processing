@@ -23,6 +23,7 @@ Hai hệ thống dùng **cùng engine Tesseract**. Đóng góp được kiểm t
 | `patch_eval_cell.py` | Script patch cell 13 notebook theo rule chấm hiện tại. |
 | `read.md` | Mô tả ý tưởng gốc. |
 | `bao_cao_ocr.md` | Báo cáo dự án theo cấu trúc bài tập. |
+| `image processing.docx` | Báo cáo môn học bằng tiếng Việt, viết lại theo pipeline và số liệu nghiệm thu hiện tại. |
 | `data/` | 8 ảnh: `1.jpg`, `2.jpg`, `3.jpg`, `4.jpg`, `5.jpg`, `6.jpg`, `7.jpg`, `8.jpg`. |
 | `eval_easy_anchor.csv` | Kết quả từng câu; cột chính đã bỏ `, . : ;`, cột `_raw` giữ text gốc. |
 | `eval_easy_anchor_summary.json` | Tổng hợp nghiệm thu chính. |
