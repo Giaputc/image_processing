@@ -15,7 +15,8 @@ Hai hệ thống dùng **cùng engine Tesseract**. Đóng góp được kiểm t
 | File | Vai trò |
 |---|---|
 | `ocr_colab_(1)(1)(1).ipynb` | Notebook gốc của người dùng, giữ nguyên để đối chiếu. |
-| `ocr_colab_fixed.ipynb` | Notebook chính. Cell 12 chứa pipeline xử lý/OCR; cell 13 chứa đánh giá cuối cùng căn qua EasyOCR. |
+| `ocr_colab_fixed.ipynb` | Notebook chính dùng cho kết quả nghiệm thu. Cell 12 chứa pipeline xử lý/OCR; cell 13 chứa đánh giá cuối cùng căn qua EasyOCR. |
+| `ocr_colab_clean.ipynb` | Phiên bản viết lại, gọn và có comment giải thích từng bước. Giữ nguyên ý tưởng clustering; dùng để đọc/học pipeline. |
 | `TESSERACT.ipynb` | Notebook Tesseract trần gốc, 6 config và `quality_score`. **Không phải baseline trong CSV cuối**. |
 | `eval_easy_anchor.py` | Script đánh giá chính, xuất `eval_easy_anchor.csv`. |
 | `eval_ablation.py` | Script chạy một lượt OCR rồi tạo các biến thể `current`, `no_fixes`, `no_post`, `raw`, `fair`. |
