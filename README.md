@@ -26,7 +26,8 @@ Hai hệ thống dùng **cùng engine Tesseract**. Đóng góp được kiểm t
 | `image processing.docx` | Báo cáo môn học bằng tiếng Việt, viết lại theo pipeline và số liệu nghiệm thu hiện tại. |
 | `image_processing_slides.pptx` | Slide thuyết trình bằng tiếng Anh, 11 slide; có slide output thật từ notebook và bảng kết quả/ablation. |
 | `OCR Preprocessing & Pipeline.pptx` | Deck gốc 8 slide, giữ nguyên tiêu đề; bổ sung slide `Results` dùng ảnh `data/6.jpg` và slide `Acceptance / Evaluation`. |
-| `OCR_Preprocessing_New.pptx` | Deck mới 10 slide, tạo từ đầu; slide 5 show đoạn text nhận dạng từ vùng chữ trên ảnh 6, có slide visualization ảnh → mask → components → regions → crop và bảng kết quả gộp fair/unfair/clean-raw. |
+| `OCR_Preprocessing_New.pptx` | Deck mới 10 slide, tạo từ đầu; slide 5 show đoạn text nhận dạng từ vùng chữ trên ảnh 6, có slide visualization ảnh → mask → components → regions → crop và bảng kết quả gộp fair/unfair/clean-raw; đã nhúng speaker notes. |
+| `huong_dan_thuyet_trinh.md` | Script thuyết trình tiếng Việt cho 3 thành viên: phân công slide, thời lượng ~11 phút, số liệu cần nhớ, câu nói từng slide, Q&A và checklist. |
 | `data/` | 8 ảnh: `1.jpg`, `2.jpg`, `3.jpg`, `4.jpg`, `5.jpg`, `6.jpg`, `7.jpg`, `8.jpg`. |
 | `eval_easy_anchor.csv` | Kết quả từng câu; cột chính đã bỏ `, . : ;`, cột `_raw` giữ text gốc. |
 | `eval_easy_anchor_summary.json` | Tổng hợp nghiệm thu chính. |
