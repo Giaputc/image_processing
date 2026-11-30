@@ -30,6 +30,7 @@ Hai hệ thống dùng **cùng engine Tesseract**. Đóng góp được kiểm t
 | `ablation_summary.json` | Bảng so sánh các biến thể hậu xử lý. |
 | `ablation_pair_diff.csv` | So sánh từng cặp `current` vs `no_fixes`. |
 | `ablation_missing_diag.csv` | Chẩn đoán 16 đoạn algo ngắn hơn EasyOCR. |
+| `eval_clean_no_post_summary.json` | Tổng hợp thử nghiệm bỏ hậu xử lý trên `ocr_colab_clean.ipynb`. |
 
 ## 3. Pipeline thuật toán (`ocr_colab_fixed.ipynb`, cell 12)
 
@@ -130,6 +131,21 @@ Bảng dưới đây là kết quả ban đầu: `66 / 10`, `3 / 28 / 31`, với
 | 8.jpg | 3 | 5 | 1 | 0 | 1 | 2 |
 
 Tổng không đổi vì nội dung ảnh được đổi chỗ giữa `7.jpg` và `8.jpg` so với bản trước.
+
+### 6.2 Thử nghiệm bỏ hậu xử lý ký tự (text thô cả hai bên)
+
+Chạy lại `ocr_colab_clean.ipynb` sau khi **không gọi** `clean_text` / `post_process_text` ở cả Tesseract lẫn thuật toán:
+
+| Chỉ số | Tesseract | Thuật toán |
+|---|---:|---:|
+| Câu EasyOCR | 71 | 71 |
+| Cặp ghép được | 39 | 39 |
+| Bỏ qua | 32 | 32 |
+| **Tổng rác** | **45** | **14** |
+| **Câu thắng** | 3 | **19** |
+| **Hòa** | — | 17 |
+
+Kết quả này được lưu trong `eval_clean_no_post_summary.json`. So với pipeline nghiệm thu (`ocr_colab_fixed.ipynb`) chạy chế độ `raw` trong ablation: `66 / 14`, `5 / 28 / 29` trên **62 cặp**. Con số của notebook sạch chỉ có 39 cặp vì phần clustering được viết lại đơn giản hơn; không nên dùng để thay bảng nghiệm thu chính, nhưng nó cho thấy thuật toán vẫn ít rác hơn ngay cả khi **không bên nào được hậu xử lý**.
 
 ## 7. Ablation và cảnh báo công bằng
 

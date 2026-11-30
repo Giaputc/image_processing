@@ -1,0 +1,10 @@
+{
+  "easy_sentences": 71,
+  "matched": 39,
+  "unmatched": 32,
+  "garbage_tess": 45,
+  "garbage_algo": 14,
+  "win_tess": 3,
+  "win_algo": 19,
+  "tie": 17
+}

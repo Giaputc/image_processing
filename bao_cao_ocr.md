@@ -75,6 +75,7 @@ Vì phạm vi đề tài rộng, chúng em chỉ tập trung cải thiện **m�
 
 - Khi chưa công bằng hóa hậu xử lý, chênh lệch lớn hơn (66 so với 10); số liệu ở bảng trên là số đã hiệu chỉnh.
 - Ablation: bỏ `clean_text` làm rác của phương pháp đề xuất tăng từ 10 lên 14; các rule sửa lỗi chính tả không ảnh hưởng kết quả (0/62 cặp thay đổi).
+- Thử nghiệm bổ sung trên `ocr_colab_clean.ipynb` với **text thô cả hai bên** (không hậu xử lý): 45 rác cho Tesseract, 14 cho phương pháp đề xuất, 19 thắng / 3 thua / 17 hòa trên 39 cặp. Số cặp ít hơn vì bản notebook sạch dùng clustering đơn giản hơn; số liệu chính vẫn lấy từ bảng 62 cặp ở trên.
 - Rác của Tesseract tập trung ở một số ảnh (ảnh 2, 5, 8), phù hợp với giả thuyết ảnh nhiều icon và bố cục phức tạp.
 
 **Kết luận:** trên tập thử nghiệm, phân cụm vùng chữ trước OCR giúp giảm ký tự rác so với Tesseract toàn trang.
