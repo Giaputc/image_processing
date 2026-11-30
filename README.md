@@ -16,7 +16,7 @@ Hai hệ thống dùng **cùng engine Tesseract**. Đóng góp được kiểm t
 |---|---|
 | `ocr_colab_(1)(1)(1).ipynb` | Notebook gốc của người dùng, giữ nguyên để đối chiếu. |
 | `ocr_colab_fixed.ipynb` | Notebook chính dùng cho kết quả nghiệm thu. Cell 12 chứa pipeline xử lý/OCR; cell 13 chứa đánh giá cuối cùng căn qua EasyOCR. |
-| `ocr_colab_clean.ipynb` | Phiên bản viết lại bằng **tiếng Anh**, có markdown giải thích chi tiết cho từng cell. Giữ nguyên ý tưởng clustering; dùng để đọc/học pipeline. |
+| `ocr_colab_clean.ipynb` | Phiên bản viết lại bằng **tiếng Anh**, có markdown giải thích chi tiết cho từng cell, có cell upload ảnh riêng, và **đã xóa hoàn toàn hậu xử lý ký tự**. |
 | `TESSERACT.ipynb` | Notebook Tesseract trần gốc, 6 config và `quality_score`. **Không phải baseline trong CSV cuối**. |
 | `eval_easy_anchor.py` | Script đánh giá chính, xuất `eval_easy_anchor.csv`. |
 | `eval_ablation.py` | Script chạy một lượt OCR rồi tạo các biến thể `current`, `no_fixes`, `no_post`, `raw`, `fair`. |
@@ -134,7 +134,7 @@ Tổng không đổi vì nội dung ảnh được đổi chỗ giữa `7.jpg` v
 
 ### 6.2 Thử nghiệm bỏ hậu xử lý ký tự (text thô cả hai bên)
 
-Chạy lại `ocr_colab_clean.ipynb` sau khi **không gọi** `clean_text` / `post_process_text` ở cả Tesseract lẫn thuật toán:
+Chạy lại `ocr_colab_clean.ipynb` sau khi **xóa hoàn toàn** `clean_text` / `post_process_text` khỏi notebook, nên cả Tesseract lẫn thuật toán chỉ dùng text thô:
 
 | Chỉ số | Tesseract | Thuật toán |
 |---|---:|---:|
