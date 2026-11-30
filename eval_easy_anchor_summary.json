@@ -1,0 +1,14 @@
+{
+  "threshold": 0.25,
+  "images": 8,
+  "easy_sentences": 71,
+  "matched_pairs": 62,
+  "unmatched": 9,
+  "garbage_tess": 66,
+  "garbage_algo": 10,
+  "win_tess": 3,
+  "win_algo": 28,
+  "tie": 31,
+  "mean_sim_tess": 0.776,
+  "mean_sim_algo": 0.773
+}

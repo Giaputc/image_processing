@@ -1,0 +1,57 @@
+{
+  "current": {
+    "garbage_tess": 66,
+    "garbage_algo": 10,
+    "win_tess": 3,
+    "win_algo": 28,
+    "tie": 31,
+    "matched": 62,
+    "unmatched": 9,
+    "mean_sim_tess": 0.776,
+    "mean_sim_algo": 0.773
+  },
+  "no_fixes": {
+    "garbage_tess": 66,
+    "garbage_algo": 10,
+    "win_tess": 3,
+    "win_algo": 28,
+    "tie": 31,
+    "matched": 62,
+    "unmatched": 9,
+    "mean_sim_tess": 0.776,
+    "mean_sim_algo": 0.773
+  },
+  "no_post": {
+    "garbage_tess": 66,
+    "garbage_algo": 10,
+    "win_tess": 3,
+    "win_algo": 28,
+    "tie": 31,
+    "matched": 62,
+    "unmatched": 9,
+    "mean_sim_tess": 0.776,
+    "mean_sim_algo": 0.773
+  },
+  "raw": {
+    "garbage_tess": 66,
+    "garbage_algo": 14,
+    "win_tess": 5,
+    "win_algo": 28,
+    "tie": 29,
+    "matched": 62,
+    "unmatched": 9,
+    "mean_sim_tess": 0.776,
+    "mean_sim_algo": 0.7727
+  },
+  "fair": {
+    "garbage_tess": 22,
+    "garbage_algo": 10,
+    "win_tess": 3,
+    "win_algo": 15,
+    "tie": 45,
+    "matched": 63,
+    "unmatched": 8,
+    "mean_sim_tess": 0.7766,
+    "mean_sim_algo": 0.7649
+  }
+}
