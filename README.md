@@ -24,6 +24,7 @@ Hai hệ thống dùng **cùng engine Tesseract**. Đóng góp được kiểm t
 | `read.md` | Mô tả ý tưởng gốc. |
 | `bao_cao_ocr.md` | Báo cáo dự án theo cấu trúc bài tập. |
 | `image processing.docx` | Báo cáo môn học bằng tiếng Việt, viết lại theo pipeline và số liệu nghiệm thu hiện tại. |
+| `image_processing_slides.pptx` | Slide thuyết trình bằng tiếng Anh, 11 slide, tóm tắt pipeline, ablation và kết quả nghiệm thu. |
 | `data/` | 8 ảnh: `1.jpg`, `2.jpg`, `3.jpg`, `4.jpg`, `5.jpg`, `6.jpg`, `7.jpg`, `8.jpg`. |
 | `eval_easy_anchor.csv` | Kết quả từng câu; cột chính đã bỏ `, . : ;`, cột `_raw` giữ text gốc. |
 | `eval_easy_anchor_summary.json` | Tổng hợp nghiệm thu chính. |
